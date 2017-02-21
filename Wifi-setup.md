@@ -1,4 +1,4 @@
-Config below need to put into
+Config below need to put into `wpa_supplicant.conf`
 
 ```
 [connection]
