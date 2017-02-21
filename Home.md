@@ -1,3 +1,3 @@
 ###
 Information
-* [Wifi Setup](wifi-setup)
+* [Wifi Setup](Wifi-setup)
