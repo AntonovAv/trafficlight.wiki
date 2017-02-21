@@ -1,1 +1,3 @@
-Welcome to the trafficlight wiki!
+###
+Information
+* [Wifi Setup](wifi-setup)
