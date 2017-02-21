@@ -1,13 +1,18 @@
-Config below need to put into `wpa_supplicant.conf`  
-For connect to Enterprise WiFi netwotk
+Config below need to put into new file with `name =  ``wpa_supplicant.conf`  
+For connect to Enterprise WiFi netwotk  
+
+1. Open `nmtui` and create new wifi connection with `NAME` (select _auto connect_)  
+2. go to NetworkManager/system-connections/  
+3. edit `NAME` file as below    
 
 ```
 [connection]
-id=SSID
+id=NAME
+uuid=<uuid>
 type=wifi
 
 [wifi]
-ssid=Actinet
+ssid=SSID
 mode=infrastructure
 mac-address=<mac>
 
