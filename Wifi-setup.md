@@ -1,4 +1,5 @@
-Config below need to put into `wpa_supplicant.conf`
+Config below need to put into `wpa_supplicant.conf` 
+For connect to Enterprise WiFi netwotk
 
 ```
 [connection]
