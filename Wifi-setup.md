@@ -2,7 +2,7 @@ Config below need to put into `wpa_supplicant.conf`
 
 ```
 [connection]
-id=Actinet
+id=SSID
 type=wifi
 
 [wifi]
