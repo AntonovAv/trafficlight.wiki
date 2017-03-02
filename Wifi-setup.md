@@ -1,3 +1,21 @@
+Without wifi possible to connect to board via LAN or via debug UART  
+
+```
+ ____________
+|
+| gnd rx tx
+| o o o 
+|______
+|      |
+| LAN  |
+|______|
+|______
+|_ USB_|
+
+```
+
+![schematics](http://chiptron.petus.cz/OrangePi_Zero_shield_expansion_board/OrangePi_Zero_Pinout_header.jpg)
+
 Config below need to put into new file with `name =  ``wpa_supplicant.conf`  
 For connect to Enterprise WiFi netwotk  
 
