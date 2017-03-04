@@ -1,1 +1,1 @@
-Orange PI Zero will be works under [Armbian](https://www.armbian.com/orange-pi-zero/) `Debian Jessie` 
+Orange PI Zero will be works under [Armbian](https://www.armbian.com/orange-pi-zero/) `Debian Jessie|Ubuntu Xenial` 
