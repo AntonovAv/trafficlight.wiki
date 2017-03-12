@@ -5,7 +5,7 @@ TODO implement
 Пакет нативный, поэтому надо его скомпилить (делается автоматически, но...)
  - на windows  
 Возможно, надо будет установить тулзы [инструкция](https://github.com/nodejs/node-gyp)   
- - unix
+ - unix  
 Устанавливать модули следующей командой `sudo npm install --unsafe-perm`
 
 
