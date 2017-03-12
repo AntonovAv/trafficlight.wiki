@@ -1,11 +1,12 @@
-TODO implement   
 
-Для воспроизведения mp3 используется пакет [player](https://www.npmjs.com/package/player)  
+Для проигрывания используется пакет [speaker](https://www.npmjs.com/package/speaker)  
+Для декодирования mp3 используется пакет [lame](https://www.npmjs.com/package/lame)  
 
-Пакет нативный, поэтому надо его скомпилить (делается автоматически, но...)
+Пакеты нативные, поэтому надо его скомпилить (делается автоматически, но...)
  - на windows  
 Возможно, надо будет установить тулзы [инструкция](https://github.com/nodejs/node-gyp)   
  - unix  
+Перед установкой пакетов надо установить дополнительную либу для аудио `sudo apt-get install libasound2-dev`
 Устанавливать модули следующей командой `sudo npm install --unsafe-perm`
 
 
