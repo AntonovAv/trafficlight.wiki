@@ -7,4 +7,6 @@ Orange PI Zero will be works under [Armbian](https://www.armbian.com/orange-pi-z
 Если пакет не найден, то надо устанавливать 'mongodb'
 
 ###Pinout:  
-![schematics](http://chiptron.petus.cz/OrangePi_Zero_shield_expansion_board/OrangePi_Zero_Pinout_header.jpg)
+![schematics](http://chiptron.petus.cz/OrangePi_Zero_shield_expansion_board/OrangePi_Zero_Pinout_header.jpg)   
+
+![more_pinout](https://2.bp.blogspot.com/-01GaVU4f26M/WLT83LmxWlI/AAAAAAAAA8Q/NzqPgnucnG4OuQvjh8iQustE-xLBCQR9wCLcB/s1600/Orange-Pi-Zero-pinout.jpg)
