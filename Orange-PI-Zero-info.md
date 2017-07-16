@@ -2,5 +2,9 @@ Orange PI Zero will be works under [Armbian](https://www.armbian.com/orange-pi-z
 
 Для установки Node.js:  [official](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions)  
 
+Для установки MongoDB [instruction](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)  
+[если сервис не запускается](https://askubuntu.com/questions/770054/mongodb-3-2-doesnt-start-on-lubuntu-16-04-lts-as-a-service)  
+Если пакет не найден, то надо устанавливать 'mongodb'
+
 ###Pinout:  
 ![schematics](http://chiptron.petus.cz/OrangePi_Zero_shield_expansion_board/OrangePi_Zero_Pinout_header.jpg)
