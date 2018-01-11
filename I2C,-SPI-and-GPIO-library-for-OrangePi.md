@@ -3,7 +3,9 @@
 будет использоваться устройство `/dev/i2c-0`   
 для сборки: надо зайти в папку `hardware` и выполнить `node-gyp rebuild`.   
 сервер надо будет запускать с рутовыми правами для доступа к устройству.  
-Для работы используется написанный модуль на основе стандартных либ и пакетами [orangepi_PC_gpio_pyH3](https://github.com/duxingkei33/orangepi_PC_gpio_pyH3), [node-i2c](https://github.com/kelly/node-i2c)
+Для работы используется написанный модуль на основе стандартных либ и пакетами [orangepi_PC_gpio_pyH3](https://github.com/duxingkei33/orangepi_PC_gpio_pyH3)      
+
+Инсрукция по настройке i2c: [node-i2c](https://github.com/kelly/node-i2c)
 
 
 ### Полезная инфа:   
