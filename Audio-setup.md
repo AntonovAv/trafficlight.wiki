@@ -22,3 +22,8 @@ MIN_SPEED=240000
 MAX_SPEED=1200000
 GOVERNOR=ondemand 
 ```
+
+С версией armbian на ядре MAINLINE для запуска звука надо добавить в файл `/boot/armbianEnv.txt` строчку ([link](https://forum.armbian.com/topic/5147-orange-pi-zero-no-sound-and-no-sound-card/)) 
+```
+overlays=analog-codec
+```
