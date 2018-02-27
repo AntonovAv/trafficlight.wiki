@@ -20,7 +20,7 @@ Config below need to put into new file with `name =  ``wpa_supplicant.conf`
 For connect to Enterprise WiFi netwotk  
 
 1. Open `nmtui` and create new wifi connection with `NAME` (select _auto connect_)  
-2. go to NetworkManager/system-connections/  
+2. go to /etc/NetworkManager/system-connections/  
 3. edit `NAME` file as below    
 
 ```
