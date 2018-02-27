@@ -25,28 +25,44 @@ For connect to Enterprise WiFi netwotk
 
 ```
 [connection]
-id=NAME
-uuid=<uuid>
+id=Actitime
+uuid=470f2caf-e93e-4a03-9b84-f72f9be80993
 type=wifi
+permissions=
+secondaries=
+timestamp=1519733614
 
 [wifi]
-ssid=SSID
+mac-address=DC:44:6D:96:9D:BC
+mac-address-blacklist=
+mac-address-randomization=0
 mode=infrastructure
-mac-address=<mac>
+seen-bssids=B8:A3:86:B2:5D:40;
+ssid=Actinet
 
-[802-11-wireless-security]
-key-mgmt=wpa-eap
+[wifi-security]
 auth-alg=open
+group=
+key-mgmt=wpa-eap
+pairwise=
+proto=
 
 [802-1x]
+altsubject-matches=
 eap=peap;
-identity=useranme
-password=password
+identity=username
+password=
+phase2-altsubject-matches=
 phase2-auth=mschapv2
 
 [ipv4]
+address1=192.168.101.167/20,192.168.101.1
+dns=192.168.101.8;77.88.8.8;
+dns-search=
 method=auto
 
 [ipv6]
+addr-gen-mode=eui64
+dns-search=
 method=auto
 ```
