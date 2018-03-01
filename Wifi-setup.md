@@ -66,3 +66,6 @@ addr-gen-mode=eui64
 dns-search=
 method=auto
 ```
+
+если не работает wifi (предположительно после `armbian-config`):   
+[link](https://askubuntu.com/questions/506021/cant-connect-to-the-wifi)
