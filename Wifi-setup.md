@@ -1,4 +1,4 @@
-Without wifi possible to connect to board via LAN or via debug UART  
+Without wifi possible to connect to board via LAN or via debug UART  TEST
 
 ```
  ____________
